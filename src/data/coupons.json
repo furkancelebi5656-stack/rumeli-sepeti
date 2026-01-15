@@ -1,0 +1,30 @@
+[
+  {
+    "code": "YENI20",
+    "discountType": "percentage",
+    "discountValue": 20,
+    "minOrderAmount": 100,
+    "isActive": true
+  },
+  {
+    "code": "SEPET50",
+    "discountType": "fixed",
+    "discountValue": 50,
+    "minOrderAmount": 200,
+    "isActive": true
+  },
+  {
+    "code": "HOSGELDIN",
+    "discountType": "percentage",
+    "discountValue": 15,
+    "minOrderAmount": 150,
+    "isActive": true
+  },
+  {
+    "code": "TAKIPCI100",
+    "discountType": "fixed",
+    "discountValue": 100,
+    "minOrderAmount": 500,
+    "isActive": true
+  }
+]
